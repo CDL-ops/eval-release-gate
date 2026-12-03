@@ -8,6 +8,4 @@ def ask_llm(prompt):
         return "negative"
     if "love" in text or "great" in text or "good" in text:
         return "positive"
-    if "hate" in text or "bad" in text or "awful" in text:
-        return "negative"
     return "neutral"
