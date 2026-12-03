@@ -1,4 +1,5 @@
 [
+  {"input": "I love sunny days", "expected": "positive"},
   {"input": "I love this phone", "expected": "positive"},
   {"input": "This movie was great", "expected": "positive"},
   {"input": "The food was good", "expected": "positive"},
