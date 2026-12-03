@@ -1,0 +1,12 @@
+[
+  {"input": "I love this phone", "expected": "positive"},
+  {"input": "This movie was great", "expected": "positive"},
+  {"input": "The food was good", "expected": "positive"},
+  {"input": "I hate waiting in line", "expected": "negative"},
+  {"input": "That was a bad idea", "expected": "negative"},
+  {"input": "The weather is awful today", "expected": "negative"},
+  {"input": "The meeting is at 3pm", "expected": "neutral"},
+  {"input": "I bought a new chair", "expected": "neutral"},
+  {"input": "The bus arrived on time", "expected": "neutral"},
+  {"input": "This is not good at all", "expected": "negative"}
+]
